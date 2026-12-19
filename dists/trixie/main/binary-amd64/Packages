@@ -1,0 +1,119 @@
+Package: velthon-app-layers
+Version: 0.1~preview+b163
+Architecture: all
+Maintainer: VELTHON <hello@velthon.tech>
+Installed-Size: 6
+Section: misc
+Priority: optional
+Homepage: https://velthon.tech
+Depends: velthon-desktop
+Description: VELTHON OS app layers: Android, Windows and AppImage apps
+ Starters for Android apps (Waydroid), Windows programs (Wine) and AppImages.
+Filename: pool/main/v/velthon-app-layers/velthon-app-layers_0.1~preview+b163_all.deb
+Size: 3344
+MD5sum: 7c2623d1710c2e0c7a391f5cc8520a29
+SHA256: 6da6cfdc70df553082c971c6765c905c134bfa52e20dd864f90439b4be8693ac
+
+Package: velthon-archive-keyring
+Version: 0.1~preview+b163
+Architecture: all
+Maintainer: VELTHON <hello@velthon.tech>
+Installed-Size: 8
+Section: misc
+Priority: optional
+Homepage: https://velthon.tech
+Description: VELTHON OS update repository and its signing key
+ The key VELTHON signs its packages with, and the apt source for VELTHON's updates.
+Filename: pool/main/v/velthon-archive-keyring/velthon-archive-keyring_0.1~preview+b163_all.deb
+Size: 1428
+MD5sum: 6e4382d04b5a95508b9e1a6dd48d0084
+SHA256: ec0c22ef0a15b0a412d78dcf551a7a319b6098153d84b7d7342501b8836d3ef7
+
+Package: velthon-branding
+Version: 0.1~preview+b163
+Architecture: all
+Maintainer: VELTHON <hello@velthon.tech>
+Installed-Size: 3167
+Section: misc
+Priority: optional
+Homepage: https://velthon.tech
+Description: VELTHON OS look: themes, wallpapers, boot screen and fonts
+ Window and greeter themes, the VELTHON wallpapers and living sky, the boot screen,
+ the VELTHON mark and the fonts the desktop uses (Roboto Condensed, Sofia Sans).
+Filename: pool/main/v/velthon-branding/velthon-branding_0.1~preview+b163_all.deb
+Size: 2746908
+MD5sum: 7bfced6fae2ceb40fdac32f2356cf5c9
+SHA256: 8ea198919fdb3412ef10ac873ea697d78fd799310db677cd5fd1cf9f06dd701c
+
+Package: velthon-defaults
+Version: 0.1~preview+b163
+Architecture: all
+Maintainer: VELTHON <hello@velthon.tech>
+Installed-Size: 31
+Section: misc
+Priority: optional
+Homepage: https://velthon.tech
+Depends: nftables, unattended-upgrades, apparmor
+Description: VELTHON OS default settings
+ System settings VELTHON starts with: sign-in screen, memory and swap, keyboard, apps for each
+ file type and the first-start settings for new people on this PC.
+Filename: pool/main/v/velthon-defaults/velthon-defaults_0.1~preview+b163_all.deb
+Size: 12948
+MD5sum: 6b86309b1d4887dd0a31e48ecf25468f
+SHA256: 48ba52c7584b75b38ea09cdfe40590cc7a67662a104e60c499314f3ec6fe2df9
+
+Package: velthon-desktop
+Version: 0.1~preview+b163
+Architecture: all
+Maintainer: VELTHON <hello@velthon.tech>
+Installed-Size: 1358
+Section: misc
+Priority: optional
+Homepage: https://velthon.tech
+Depends: python3, python3-gi, python3-holidays, gir1.2-gtk-3.0, espeak-ng, poppler-utils, gir1.2-gtklayershell-0.1, gir1.2-gtksessionlock-0.1, libgtk-session-lock0, velthon-branding, velthon-defaults, velthon-hwdetect
+Description: VELTHON OS desktop: Home, Dock, All Apps, Store, Settings and the VELTHON apps
+ The VELTHON desktop and its apps, written in Python with GTK.
+Filename: pool/main/v/velthon-desktop/velthon-desktop_0.1~preview+b163_all.deb
+Size: 359872
+MD5sum: 311410e7cad8c43b380c72315fb1364d
+SHA256: 715d9ec902622ddf270520a630e562e2b750f76476761fbffa2a17fc3d0a430a
+
+Package: velthon-hwdetect
+Version: 0.1~preview+b163
+Architecture: all
+Maintainer: VELTHON <hello@velthon.tech>
+Installed-Size: 304
+Section: misc
+Priority: optional
+Homepage: https://velthon.tech
+Depends: python3
+Description: VELTHON OS hardware detection
+ Detects the PC at every start and applies model fixes, drivers and the performance tier.
+Filename: pool/main/v/velthon-hwdetect/velthon-hwdetect_0.1~preview+b163_all.deb
+Size: 28324
+MD5sum: 696b0371c5f5f9dfb0b4fed5df427287
+SHA256: 7b37233108a27b9a33d93828297edd22ebc7bb9bcc6960f97d0b957d3f58835e
+
+Package: velthon-os
+Version: 0.1~preview+b163
+Architecture: all
+Maintainer: VELTHON <hello@velthon.tech>
+Installed-Size: 1
+Section: misc
+Priority: optional
+Homepage: https://velthon.tech
+Depends: velthon-desktop (= 0.1~preview+b163), velthon-branding (= 0.1~preview+b163), velthon-defaults (= 0.1~preview+b163), velthon-hwdetect (= 0.1~preview+b163), velthon-app-layers (= 0.1~preview+b163), velthon-archive-keyring (= 0.1~preview+b163)
+Description: VELTHON OS (all of VELTHON's own packages)
+ Installs every VELTHON package; updating it brings the whole of VELTHON up to date.
+ .
+ What's new in this update:
+ - Settings: “Set up VELTHON” leaves the list once every step is done
+ - Smoother on older laptops: updates and downloads run at the lowest priority, My Desktop AI uses lighter drawing
+ - A VELTHON tune with the logo at start-up, and a short one at shut-down (Settings › Sound)
+ - New app: USB Maker writes any .iso or .img to a USB stick to start a PC from
+ - Cloud accounts: sign in to Google Drive, OneDrive or iCloud Drive and see them in Files, kept in sync
+ - Files has Documents, Downloads, Pictures, Music, Videos and Users on the left, like Windows
+Filename: pool/main/v/velthon-os/velthon-os_0.1~preview+b163_all.deb
+Size: 1216
+MD5sum: cbed88d2bafaf37f839dbebb2707f2fc
+SHA256: c8e3433c64f93af5e70494061fb918f91b4aa3a3615892d32ee687c3e97574fd
