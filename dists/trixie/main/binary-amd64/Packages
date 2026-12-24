@@ -1,0 +1,119 @@
+Package: velthon-app-layers
+Version: 0.1~preview+b199
+Architecture: all
+Maintainer: VELTHON <hello@velthon.tech>
+Installed-Size: 6
+Section: misc
+Priority: optional
+Homepage: https://velthon.tech
+Depends: velthon-desktop
+Description: VELTHON OS app layers: Android, Windows and AppImage apps
+ Starters for Android apps (Waydroid), Windows programs (Wine) and AppImages.
+Filename: pool/main/v/velthon-app-layers/velthon-app-layers_0.1~preview+b199_all.deb
+Size: 3344
+MD5sum: 4c1cd666acc75efb36e6b2174b173381
+SHA256: b6a282e5d1983c8dbba5c16c2a9e599a640840f2f6d4c452b628fa86185e2542
+
+Package: velthon-archive-keyring
+Version: 0.1~preview+b199
+Architecture: all
+Maintainer: VELTHON <hello@velthon.tech>
+Installed-Size: 8
+Section: misc
+Priority: optional
+Homepage: https://velthon.tech
+Description: VELTHON OS update repository and its signing key
+ The key VELTHON signs its packages with, and the apt source for VELTHON's updates.
+Filename: pool/main/v/velthon-archive-keyring/velthon-archive-keyring_0.1~preview+b199_all.deb
+Size: 1428
+MD5sum: cef0fbc15f7f3dad882a68f8e1b9be03
+SHA256: 49a37278c6dd58ea7e546574687b1cb7335cef0644a1654f85573f43a33929a1
+
+Package: velthon-branding
+Version: 0.1~preview+b199
+Architecture: all
+Maintainer: VELTHON <hello@velthon.tech>
+Installed-Size: 3386
+Section: misc
+Priority: optional
+Homepage: https://velthon.tech
+Description: VELTHON OS look: themes, wallpapers, boot screen and fonts
+ Window and greeter themes, the VELTHON wallpapers and living sky, the boot screen,
+ the VELTHON mark and the fonts the desktop uses (Roboto Condensed, Sofia Sans).
+Filename: pool/main/v/velthon-branding/velthon-branding_0.1~preview+b199_all.deb
+Size: 2832268
+MD5sum: f6659bec8c357c34a791b4645f52a83b
+SHA256: 2d350d219174f0f87a9372c609f6137229d712fe0f73913cc03c061357c776b1
+
+Package: velthon-defaults
+Version: 0.1~preview+b199
+Architecture: all
+Maintainer: VELTHON <hello@velthon.tech>
+Installed-Size: 34
+Section: misc
+Priority: optional
+Homepage: https://velthon.tech
+Depends: nftables, unattended-upgrades, apparmor
+Description: VELTHON OS default settings
+ System settings VELTHON starts with: sign-in screen, memory and swap, keyboard, apps for each
+ file type and the first-start settings for new people on this PC.
+Filename: pool/main/v/velthon-defaults/velthon-defaults_0.1~preview+b199_all.deb
+Size: 14748
+MD5sum: 9464792cc569489a6379d6b60cdcdd5c
+SHA256: 15921b6e251b505f192cd1800f2eba61d27dcb1826f9cba2e52a536f67c489a2
+
+Package: velthon-desktop
+Version: 0.1~preview+b199
+Architecture: all
+Maintainer: VELTHON <hello@velthon.tech>
+Installed-Size: 1530
+Section: misc
+Priority: optional
+Homepage: https://velthon.tech
+Depends: python3, python3-gi, python3-holidays, gir1.2-gtk-3.0, espeak-ng, poppler-utils, gir1.2-gtklayershell-0.1, gir1.2-gtksessionlock-0.1, libgtk-session-lock0, gir1.2-webkit2-4.1, velthon-branding, velthon-defaults, velthon-hwdetect
+Description: VELTHON OS desktop: Home, Dock, All Apps, Store, Settings and the VELTHON apps
+ The VELTHON desktop and its apps, written in Python with GTK.
+Filename: pool/main/v/velthon-desktop/velthon-desktop_0.1~preview+b199_all.deb
+Size: 394872
+MD5sum: 84dfa0c3bf4eb2d40a953ba9e1cd09d5
+SHA256: 5c966f3c9630e894566988d08aa0bc0cd4a17e983490b52b8484d02cfc52a725
+
+Package: velthon-hwdetect
+Version: 0.1~preview+b199
+Architecture: all
+Maintainer: VELTHON <hello@velthon.tech>
+Installed-Size: 306
+Section: misc
+Priority: optional
+Homepage: https://velthon.tech
+Depends: python3
+Description: VELTHON OS hardware detection
+ Detects the PC at every start and applies model fixes, drivers and the performance tier.
+Filename: pool/main/v/velthon-hwdetect/velthon-hwdetect_0.1~preview+b199_all.deb
+Size: 29220
+MD5sum: f3a28a06642145f840f422183f986b88
+SHA256: c224dcfc5d98651e258fa173f385cdaf0b05cbcd19d252f0121bf35852126d4e
+
+Package: velthon-os
+Version: 0.1~preview+b199
+Architecture: all
+Maintainer: VELTHON <hello@velthon.tech>
+Installed-Size: 1
+Section: misc
+Priority: optional
+Homepage: https://velthon.tech
+Depends: velthon-desktop (= 0.1~preview+b199), velthon-branding (= 0.1~preview+b199), velthon-defaults (= 0.1~preview+b199), velthon-hwdetect (= 0.1~preview+b199), velthon-app-layers (= 0.1~preview+b199), velthon-archive-keyring (= 0.1~preview+b199)
+Description: VELTHON OS (all of VELTHON's own packages)
+ Installs every VELTHON package; updating it brings the whole of VELTHON up to date.
+ .
+ What's new in this update:
+ - Tablet swipes read straight from the touchscreen: down = Control Center, up = open apps, sides = back, tap the bar = home
+ - On-screen keyboard: stays up while you type in Chrome; a held ⌫ never keeps deleting
+ - Swipe down from anywhere on the top bar opens the Control Center (the right side opened notifications)
+ - Every window keeps its ×; split screen holds; the Side Dock and moving-text bar no longer get in the way
+ - The boot menu (shown with Windows) has the VELTHON look; sharper boot logo; tunes only with the logo
+ - Lighter: installer leftovers and firmware for chips this PC lacks are removed; less memory in use
+Filename: pool/main/v/velthon-os/velthon-os_0.1~preview+b199_all.deb
+Size: 1252
+MD5sum: dbdfd3cb53c954d44d28f2417ec067d4
+SHA256: b2951083d378956c72c8189541e9873b1c13afea2f6233689abea4e359ef1bd5

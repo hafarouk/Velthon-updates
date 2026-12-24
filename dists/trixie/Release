@@ -1,0 +1,14 @@
+Origin: VELTHON
+Label: VELTHON OS
+Suite: trixie
+Codename: trixie
+Date: Thu, 24 Dec 2026 01:03:19 UTC
+Architectures: amd64 all
+Components: main
+Description: VELTHON OS packages
+MD5Sum:
+ 1533b0f87954d7cc5df6323b58c22b85 5230 main/binary-amd64/Packages
+ 808e8e6783372c0e1d4f8b119e2362b1 1957 main/binary-amd64/Packages.gz
+SHA256:
+ 8604b1cf5c3bd902cef77cf959ba22d87c7fde6cdd13ff01a68159cb95ac976d 5230 main/binary-amd64/Packages
+ 54beacaafe40cda9d9ec1c10541d285a35329570000d32bef59853c65945a9b2 1957 main/binary-amd64/Packages.gz
